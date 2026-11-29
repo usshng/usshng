@@ -1,8 +1,10 @@
-# Hello World!, I'm Shuhang 👋
+# Hello World! I'm Shuhang 👋
 
-I'm a **4th-year Computer Science student at the Universidad Politécnica de Madrid (UPM)** 
+I'm a **4th-year Computer Science student at the Universidad Politécnica de Madrid (UPM)**, graduating in June 2027.
 
-Throughout my degree, I've had the opportunity to learn and work on projects using C, Java, Python, C#, and Bash scripting, covering a wide range of areas — from prototyping in Figma and Android application development to compiler design, shell implementation, Docker deployments, and more.
+I focus on **systems programming, compilers and backend development**, with projects in C, Java and Python: a Unix-style shell, a compiler, an interrupt-driven driver in assembly, Android apps and AI search algorithms. I've also worked with Docker and AWS (AWS Academy).
+
+📫 Open to internships from **February 2027** · [LinkedIn](https://www.linkedin.com/in/shuhangpan)
 
 ---
 
@@ -10,61 +12,61 @@ Throughout my degree, I've had the opportunity to learn and work on projects usi
 
 ### Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square\&logo=csharp\&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square\&logo=gnubash\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-### Tools & Technologies
+### Tools & Platforms
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square\&logo=android\&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square\&logo=unity\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square\&logo=figma\&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-### 🐧 [QQ — 2D Platformer](https://github.com/Qiu2025/qq-adventures)
+### ⚙️ MyJS Compiler
 
-A 2D platform game developed in **Unity and C#** following a penguin's journey across different environments to return home.
+Compiler for a JavaScript subset written in **Java**, covering lexical, syntactic and semantic analysis with a recursive-descent parser and a symbol table.
 
-`Unity` `C#` `Game Development` `User Testing`
-
----
-
-### 📱 [Javle — Android App](https://github.com/Qiu2025/javle)
-
-An educational Android application inspired by Wordle, focused on solving **Java programming challenges**.
-
-`Java` `Android` `SQLite` `REST APIs`
+`Java` `Compilers` `Parsing` `Semantic Analysis`
 
 ---
 
 ### 🐚 Mini Shell
 
-A Unix-style command-line shell implemented in **C**.
+Unix-style command-line shell in **C** using POSIX system calls, with pipes, input/output redirection, background execution and privilege management.
 
-`C` `Linux` `Processes` `POSIX`
-
----
-
-### ⚙️ MyJS Compiler
-
-Lexical and syntactic analyzer for a JavaScript-inspired programming language developed in **Java**.
-
-`Java` `Compilers` `Parsing` `Language Processing`
+`C` `Linux` `POSIX` `Processes`
 
 ---
 
-### 🚇 [Mexico City Metro Route Finder](https://github.com/Qiu2025/metro-cdmx)
+### 📱 [Javle — Android App](https://github.com/usshng/javle)
 
-Route-finding application for the **Mexico City Metro network** using artificial intelligence search techniques.
+Educational Android app inspired by Wordle, focused on solving **Java programming challenges**.
+
+`Java` `Android` `SQLite` `REST APIs`
+
+---
+
+### 🚇 [Mexico City Metro Route Finder](https://github.com/usshng/metro-cdmx)
+
+Route finder for the **Mexico City Metro** network using **A\*** search to compute the shortest route between stations.
 
 `Python` `A*` `Algorithms` `Artificial Intelligence`
 
 ---
+
+### 🐧 [QQ — 2D Platformer](https://github.com/usshng/qq-adventures)
+
+2D platform game built in **Unity and C#** by a team of six, following a penguin's journey across different environments to return home.
+
+`Unity` `C#` `Game Development` `User Testing`
